@@ -1,0 +1,16 @@
+{
+  "name": "seed-and-shadow",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Seed & Shadow: async weekly-seeded roguelike, on Vercel + Redis",
+  "engines": {
+    "node": "22.x"
+  },
+  "dependencies": {
+    "@upstash/redis": "^1.34.0"
+  },
+  "scripts": {
+    "test": "node test/api.js",
+    "mock-redis": "node scripts/mock-redis.js"
+  }
+}
